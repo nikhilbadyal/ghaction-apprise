@@ -1,4 +1,4 @@
 apprise==2.4.0
-environs==15.3.0
+environs==15.3.1
 loguru==0.8.0
 pre-commit==4.7.0
